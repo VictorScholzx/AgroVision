@@ -1,5 +1,14 @@
+# ignorar imagens e capturas
+static/captures/
+*.jpg
+*.png
+
+# ambiente
 .venv/
 __pycache__/
-*.pyc
+
+# modelo
 *.pt
+
+# config
 .env
